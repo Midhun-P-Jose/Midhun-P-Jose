@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Midhun P Jose
 
-<!--
-**Midhun-P-Jose/Midhun-P-Jose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI & Machine Learning Developer passionate about building intelligent systems and solving real-world problems through technology.
 
-Here are some ideas to get you started:
+💻 Skilled in Python, JavaScript, and modern development tools with growing expertise in AI, ML, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 Interests:
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Data Analytics
+- Web Technologies
+
+⚡ Currently:
+- Building AI-powered projects
+- Exploring neural networks and automation
+- Improving problem-solving and development skills
+
+🛠 Tech Stack:
+Python | JavaScript | TensorFlow | Pandas | NumPy | Deep Learning | Git | GitHub | VS Code
+
+📫 Feel free to explore my projects and connect with me!
